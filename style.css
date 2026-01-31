@@ -1489,4 +1489,79 @@ body::before {
     .social-links a {
         font-size: 1.4rem;
     }
+} 
+/* ===== GLOBAL SIZE REDUCTION (SAFE) ===== */
+html {
+    font-size: 14px;   /* default 16px hota hai */
+}
+
+/* ===== NAVBAR SCALE DOWN ===== */
+nav {
+    padding: 14px 40px;
+}
+
+nav h1 {
+    font-size: 2rem;
+}
+
+nav ul li a {
+    font-size: 1.1rem;
+    padding: 6px 10px;
+}
+
+/* ===== SECTION SPACING ===== */
+.section {
+    padding: 40px 20px;
+}
+
+.section h2 {
+    font-size: 2.1rem;
+}
+
+/* ===== PROFILE ===== */
+.profile-img {
+    width: 240px;
+    height: 240px;
+}
+
+#profile h2 {
+    font-size: 2.3rem;
+}
+
+#profile p,
+.bio {
+    font-size: 1.25rem;
+}
+
+/* ===== SKETCH / GALLERY ===== */
+.sketch-card {
+    max-width: 220px;   /* sirf size kam */
+}
+
+.sketch-card img {
+    max-height: 260px;
+}
+
+/* ===== PRICE CARDS ===== */
+.price-card {
+    width: 250px;
+    padding: 20px;
+}
+
+.price-card h3 {
+    font-size: 1.3rem;
+}
+
+.price-card .price {
+    font-size: 1.7rem;
+}
+
+/* ===== ACHIEVEMENTS ===== */
+.achievement-card {
+    width: 280px;
+}
+
+/* ===== CONTACT ===== */
+.contact-card {
+    width: 220px;
 }
